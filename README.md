@@ -17,5 +17,3 @@ Given perfect knowledge of future crypto prices (1-minute intervals), determine 
 ## Solution
 Run `python solution.py` to analyze December 2025 data.
 
-## Time Complexity
-See the solution file for detailed Big O analysis.
